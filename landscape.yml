@@ -91,6 +91,6 @@ landscape:
         items:
           - item:
             name: Ritsumeikan University
-            homepage_url: https://ritsumei.ac.jp/
+            homepage_url: https://en.ritsumei.ac.jp/
             logo: ritsumeikan_university.svg
-            description: '立命館大学: Private university in Japan offering diverse academic programs and hosting the International Joint Digital Archiving Center for Japanese Art & Culture.'
+            description: Founded in 1900 in Kyoto, Ritsumeikan University is one of Japan’s leading comprehensive private universities, with campuses in Kyoto, Osaka, and Shiga. The university promotes excellence in education and research, cultivates talent capable of thriving on the global stage, and is committed to creating new knowledge and technologies to address societal challenges.
