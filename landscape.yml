@@ -58,7 +58,7 @@ landscape:
             name: Freexian
             homepage_url: https://freexian.com/
             logo: freexian.svg
-            description: Freexian provides a range of services focused on Free Software, particularly specializing in Debian GNU/Linux, including consulting, custom development, support, and training.
+            description: Founded in 2005 and led by long-standing Debian developers, Freexian is a trusted partner for businesses that rely on Debian for their infrastructure and products. Freexian’s flagship offerings include Debian LTS and ELTS, which extend security support up to ten years; PHP LTS across Debian and Ubuntu releases; and Debusine, a SaaS platform that streamlines Debian continuous integration, from source building to software delivery. Notable achievements include developing Kali Linux for OffSec and operating debusine.debian.net, a Debusine instance that supports the Debian community. Deeply committed to the long-term sustainability of Debian, Freexian actively invests in upstream development, funds community projects, and supports Debian contributors.
           - item:
             name: Hitachi, Ltd.
             homepage_url: https://hitachi.com/
